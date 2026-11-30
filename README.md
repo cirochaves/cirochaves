@@ -1,23 +1,21 @@
-## Bem-vindo(a) ao perfil do Ciro Chaves 😁
+# Olá, eu sou o Ciro Chaves 👋
 
- <div>
-   <a href="https://github.com/cirochaves">
-   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=cirochaves&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cirochaves&layout=compact&langs_count=6&theme=tokyonight"/>
-</div>
-    
-<div style="display: inline_block"><br>
-  <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-</div>
- 
-<br>
- 
-### Pra conteúdo sobre programação me segue a gente nas redes abaixo!
- 
-<div> 
-  <a href="https://instagram.com/cirochavesps" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "cirochaves97@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/cirochavesdev" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-</div>
+Desenvolvo **integrações e agentes de IA conversacional** para WhatsApp. Sou estudante de Análise e Desenvolvimento de Sistemas (UNINTER, conclusão dez/2027) e trabalho como Growth Sales na branas.io, onde construí e opero em produção o bot de qualificação de leads cuja versão demo está abaixo.
+
+Antes do código, foram mais de 7 anos em operação comercial B2B. Por isso começo sempre pela pergunta "qual é a dor real do cliente?" e só depois vou para a solução. Meu objetivo é atuar como **Forward Deployed Engineer**: entender o problema do cliente e entregar a solução funcionando em produção.
+
+## Projetos
+
+| Projeto | O que é | Stack |
+| --- | --- | --- |
+| [whatsapp-lead-qualifier-demo](https://github.com/cirochaves/whatsapp-lead-qualifier-demo) | Bot que qualifica leads no WhatsApp com IA, calcula uma nota, envia ao CRM e transfere para humano. Idempotência, retry com timeout, 12 testes e modo demo sem chave. | Node.js, Express, Claude API (tool calling), SQLite, Docker |
+| [segundo-cerebro-python-ia](https://github.com/cirochaves/segundo-cerebro-python-ia) | Base de estudo curada (NotebookLM) de Python e APIs de IA, primeira etapa da minha trilha técnica. | Python, APIs de IA |
+
+## Stack
+
+**Uso no dia a dia:** Node.js · JavaScript · APIs REST · webhooks · Claude API · WhatsApp Cloud API · n8n · SQL · Power BI
+**Estudando a fundo:** Python · Git · testes automatizados · Docker
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/cirochavesdev) · cirochavespsantos@outlook.com
